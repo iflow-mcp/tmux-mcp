@@ -1,5 +1,5 @@
 {
-  "name": "tmux-mcp",
+  "name": "@iflow-mcp/tmux-mcp",
   "version": "0.2.2",
   "description": "MCP Server for interfacing with tmux sessions",
   "type": "module",
